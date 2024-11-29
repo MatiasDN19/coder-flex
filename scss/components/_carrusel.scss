@@ -3,6 +3,13 @@
     display: flex;
     justify-content: center;
 
+    .carousel-inner {
+      .carousel-item img {
+        transition: none;
+        transform: none;
+      }
+    }
+
     img {
       align-items: center;
       justify-content: center;

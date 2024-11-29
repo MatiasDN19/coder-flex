@@ -2,22 +2,26 @@
 @import "../utilities/variables";
 
 // Main Styles
-h1 {
-    font-family: rockwell;
+  h1 {
+    font-family: "Arvo", serif;
+    font-weight: 700;
+    font-size: 60px;
     text-align: center;
     margin-top: 200px;
   
     span {
       background-color: $secondary-color;
-      padding: 2px 3px;
-      border-radius: 5px;
+      padding: 5px;
+      border-radius: 20px;
       color: $background-color;
     }
   }
   
   main{
     div h2 {
-      font-family: rockwell;
+      font-family: "Arvo", serif;
+      font-weight: 700;
+      font-size: 40px;
       display: flex;
       justify-content: center;
       margin-bottom: 25px;
@@ -56,24 +60,20 @@ h1 {
       }
     }
 
-    .destacados {
-      background-color: white;
-      text-align: center;
-      margin-top: 100px;
-      padding: 10px;
-      border-radius: 20px;
-      font-size: 30px;
-      box-shadow: 7px 13px 37px $secondary-color;
-      font-family: rockwell;
-      text-decoration: none;
-    }
-
     .texto {
+      span{
+        color: $secondary-color;
+        font-size: 45px;
+        font-family: "Kanit", sans-serif;
+        font-weight: 700;
+        font-style: italic;
+      }
         font-size: 25px;
+        color: aliceblue;
         text-align: center;
-        font-family: Arial, Helvetica, sans-serif;
+        font-family: "Kanit", sans-serif;
         padding: 50px;
-        background-color: white;
+        background-color: $primary-color;
         margin: 25px;
         border-radius: 25px;
         box-shadow: 7px 13px 37px $secondary-color;

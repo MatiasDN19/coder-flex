@@ -1,3 +1,6 @@
+@import url("https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
 * {
   margin: 0;
   padding: 0;
@@ -41,7 +44,8 @@ header {
   display: block;
   color: #db4b43;
   margin-left: 1rem;
-  font-family: montserrat;
+  font-family: "Montserrat", serif;
+  font-weight: 700;
 }
 
 .link {
@@ -89,19 +93,23 @@ header {
 }
 
 h1 {
-  font-family: rockwell;
+  font-family: "Arvo", serif;
+  font-weight: 700;
+  font-size: 60px;
   text-align: center;
   margin-top: 200px;
 }
 h1 span {
   background-color: #000000;
-  padding: 2px 3px;
-  border-radius: 5px;
+  padding: 5px;
+  border-radius: 20px;
   color: #f8f9fa;
 }
 
 main div h2 {
-  font-family: rockwell;
+  font-family: "Arvo", serif;
+  font-weight: 700;
+  font-size: 40px;
   display: flex;
   justify-content: center;
   margin-bottom: 25px;
@@ -135,26 +143,23 @@ main .search-container .search-buttom {
 main .search-container .search-buttom:hover {
   background-color: #000000;
 }
-main .destacados {
-  background-color: white;
-  text-align: center;
-  margin-top: 100px;
-  padding: 10px;
-  border-radius: 20px;
-  font-size: 30px;
-  box-shadow: 7px 13px 37px #000000;
-  font-family: rockwell;
-  text-decoration: none;
-}
 main .texto {
   font-size: 25px;
+  color: aliceblue;
   text-align: center;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Kanit", sans-serif;
   padding: 50px;
-  background-color: white;
+  background-color: #db4b43;
   margin: 25px;
   border-radius: 25px;
   box-shadow: 7px 13px 37px #000000;
+}
+main .texto span {
+  color: #000000;
+  font-size: 45px;
+  font-family: "Kanit", sans-serif;
+  font-weight: 700;
+  font-style: italic;
 }
 
 .form-registro {
@@ -391,17 +396,13 @@ form > button:hover {
   text-align: center;
 }
 
-@font-face {
-  font-family: rockwell;
-  src: url(../Fonts/Rockwell-ExtraBold.otf);
-}
-@font-face {
-  font-family: montserrat;
-  src: url(../fonts/Montserrat-SemiBold.ttf);
-}
 .carrusel {
   display: flex;
   justify-content: center;
+}
+.carrusel .carousel-inner .carousel-item img {
+  transition: none;
+  transform: none;
 }
 .carrusel img {
   align-items: center;
@@ -409,45 +410,58 @@ form > button:hover {
   width: 50px;
 }
 
-.grid-container {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  grid-template-rows: repeat(2, 1fr);
-  column-gap: 25px;
-  row-gap: 25px;
-}
-.grid-container img {
+.card {
+  background-image: url(/imgs/tarjet.png);
+  background-size: cover;
+  background-position: center;
+  border-radius: 25px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   width: 100%;
-  align-items: center;
-  justify-content: center;
-}
-.grid-container .grid-item-01 {
-  grid-column: 2/3;
-  grid-row: 1;
-}
-.grid-container .grid-item-02 {
-  grid-column: 3/4;
-  grid-row: 1;
-}
-.grid-container .grid-item-03 {
-  grid-column: 2/3;
-  grid-row: 2;
-}
-.grid-container .grid-item-04 {
-  grid-column: 3/4;
-  grid-row: 2;
-}
-.grid-container .grid-item-01 a, .grid-container .grid-item-02 a, .grid-container .grid-item-03 a, .grid-container .grid-item-04 a {
-  display: block;
-  text-align: center;
-  text-decoration: none;
+  min-height: 400px;
+  max-width: 800px;
+  margin: 10px auto;
+  padding: 30px;
   color: white;
-  font-family: Arial, Helvetica, sans-serif;
-  background-color: #000000;
-  padding: 5px;
-  border-radius: 10px;
-  margin: 0 auto;
-  width: fit-content;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-end;
+  position: relative;
+}
+.card .card-content {
+  max-width: 50%;
+  text-align: right;
+  padding-top: 0;
+  margin-top: 0;
+}
+.card .card-content .destacado {
+  font-size: 35px;
+  font-family: "Arvo", serif;
+  font-weight: 700;
+  margin-top: -10px;
+  margin-bottom: 30px;
+  color: #D8402B;
+  text-shadow: -2px 2px 3px rgba(0, 0, 0, 0.7);
+}
+.card .card-content .text-card {
+  font-size: 15px;
+  font-family: "Montserrat", serif;
+  font-weight: bold;
+  margin-bottom: 30px;
+  margin-top: -5px;
+  color: black;
+}
+.card .btn {
+  background-color: black;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  text-transform: uppercase;
+  display: inline-block;
+}
+.card .btn:hover {
+  background-color: #333;
 }
 
 @media (max-width: 992px) {
