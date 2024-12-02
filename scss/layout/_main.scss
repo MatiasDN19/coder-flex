@@ -61,6 +61,16 @@
     }
 
     .texto {
+      font-size: 25px;
+      color: aliceblue;
+      text-align: center;
+      font-family: "Kanit", sans-serif;
+      padding: 50px;
+      background-color: $primary-color;
+      margin: 25px;
+      border-radius: 25px;
+      box-shadow: 7px 13px 37px $secondary-color;
+      
       span{
         color: $secondary-color;
         font-size: 45px;
@@ -68,14 +78,5 @@
         font-weight: 700;
         font-style: italic;
       }
-        font-size: 25px;
-        color: aliceblue;
-        text-align: center;
-        font-family: "Kanit", sans-serif;
-        padding: 50px;
-        background-color: $primary-color;
-        margin: 25px;
-        border-radius: 25px;
-        box-shadow: 7px 13px 37px $secondary-color;
-      }
-}
+    }
+  }
