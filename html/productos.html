@@ -1,165 +1,181 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>eMe | Productos</title>
     <!-- meta tags -->
-    <meta name="description" content="Descubre nuestra selección de zapatillas sneakers de alta calidad a precios increíbles. Encuentra el estilo perfecto para ti en nuestra tienda online. ¡Compra ahora y luce a la moda!">
+    <meta
+      name="description"
+      content="Descubre nuestra selección de zapatillas sneakers de alta calidad a precios increíbles. Encuentra el estilo perfecto para ti en nuestra tienda online. ¡Compra ahora y luce a la moda!"
+    />
 
-    <meta name="keywords" content="tienda zapatillas, store, zapatillas, ropa, sneakers, zapatillas urbanas, productos">
-    <meta name="telephone" content="+123-456789">
-    <meta name="geo.placename" content="Argentina">
-    <meta name="author" content="Nuñez Matias">
+    <meta
+      name="keywords"
+      content="tienda zapatillas, store, zapatillas, ropa, sneakers, zapatillas urbanas, productos"
+    />
+    <meta name="telephone" content="+123-456789" />
+    <meta name="geo.placename" content="Argentina" />
+    <meta name="author" content="Nuñez Matias" />
 
-    <link rel="shortcut icon" href="../imgs/Logo mio.png" type="image/x-icon">
+    <link rel="shortcut icon" href="../imgs/Logo mio.png" type="image/x-icon" />
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
     <!--link css -->
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="../index.html">
+        <img src="../imgs/Logo mio.png" alt="Logo Empresa" />
+      </a>
+      <input type="checkbox" id="check" />
+      <label for="check" class="icons">
+        <i class="bx bx-menu" id="menu-icon"></i>
+        <i class="bx bx-x" id="close-icon"></i>
+      </label>
+      <nav class="navbar">
+        <ul>
+          <li><a class="link" href="../index.html">INICIO</a></li>
+          <li><a class="link" href="productos.html">PRODUCTOS</a></li>
+          <li><a class="link" href="nosotros.html">NOSOTROS</a></li>
+          <li><a class="link" href="contacto.html">CONTACTO</a></li>
+          <li><a class="link" href="suscribirse.html">SUSCRIBIRSE</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1><strong>SNEAKERS</strong> <span>STORE</span></h1>
+      <h2 class="titulo-seccion">Productos Destacados</h2>
 
-</head>
-<body>
-<header>
-    <a class="logo" href="../index.html">
-      <img src="../imgs/Logo mio.png" alt="Logo Empresa">
-    </a>
-    <input type="checkbox" id="check">
-    <label for="check" class="icons">
-      <i class='bx bx-menu' id="menu-icon"></i>
-      <i class='bx bx-x' id="close-icon"></i>
-    </label>
-  <nav class="navbar">
-    <ul>
-        <li><a class="link" href="../index.html">INICIO</a></li>
-        <li><a class="link" href="productos.html">PRODUCTOS</a></li>
-        <li><a class="link" href="nosotros.html">NOSOTROS</a></li>
-        <li><a class="link" href="contacto.html">CONTACTO</a></li>
-        <li><a class="link" href="suscribirse.html">SUSCRIBIRSE</a></li>
-    </ul>
-  </nav> 
-</header>
-<main>
-      <h1> <strong>SNEAKERS</strong>  <span>STORE</span></h1>
-      <div><h2>Productos Destacados</h2></div>
-        
-      <section class="carrusel">
-            <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
-                <div class="carousel-inner">
-                  <div class="carousel-item active">
-                    <img src="../imgs/ZAPATILLAS.jpg" class="d-block w-100" alt="Zapatilla1">
-                  </div>
-                  <div class="carousel-item">
-                    <img src="../imgs/ZAPATILLAS 2.jpg" class="d-block w-100" alt="Zapatilla2">
-                  </div>
-                  <div class="carousel-item">
-                    <img src="../imgs/ZAPATILLAS 3.jpg" class="d-block w-100" alt="Zapatilla3">
-                  </div>
-                  <div class="carousel-item">
-                    <img src="../imgs/ZAPATILLAS 4.jpg" class="d-block w-100" alt="Zapatilla4">
-                  </div>
-                  <div class="carousel-item">
-                    <img src="../imgs/ZAPATILLAS 5.jpg" class="d-block w-100" alt="Zapatilla5">
-                  </div>
-                </div>
-                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
-                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                  <span class="visually-hidden">Previous</span>
-                </button>
-                <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
-                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                  <span class="visually-hidden">Next</span>
-                </button>
-              </div>
-        </section>
+      <section class="productos">
+        <div class="filtros">
+          <h3>Filtros</h3>
 
-        <section class="productos">
-          <div class="filtros">
-            <h3>Filtros</h3>
-            <div class="dropdown">
-              <button class="dropbtn">Marcas</button>
-              <div class="dropdown-content">
-                <a href="#">Adidas</a>
-                <a href="#">Nike</a>
-                <a href="#">Puma</a>
-                <a href="#">Reebok</a>
-              </div>
-            </div>
-            <div class="dropdown">
-              <button class="dropbtn">Estilos</button>
-              <div class="dropdown-content">
-                <a href="#">Running</a>
-                <a href="#">Casual</a>
-                <a href="#">Deporte</a>
-              </div>
-            </div>
-            <div class="dropdown">
-              <button class="dropbtn">Talles</button>
-              <div class="dropdown-content">
-                <a href="#">38</a>
-                <a href="#">39</a>
-                <a href="#">40</a>
-                <a href="#">41</a>
-                <a href="#">42</a>
-              </div>
+          <div class="filtro-grupo">
+            <h4>Marcas</h4>
+            <div class="filtro-opciones">
+              <button data-marca="all">Todos</button>
+              <button data-marca="adidas">Adidas</button>
+              <button data-marca="nike">Nike</button>
+              <button data-marca="puma">Puma</button>
+              <button data-marca="new-balance">New Balance</button>
+              <button data-marca="atomik">Atomik</button>
             </div>
           </div>
-          
-          <div class="grid-container">
-            <div class="grid-item" data-aos="fade-right">
-              <img src="../imgs/zapatilla adidas 1.jpeg" alt="zapatilla adidas">
-              <a class="ver" href="#">Ver Producto</a>
-            </div>
-            <div class="grid-item" data-aos="fade-left">
-              <img src="../imgs/zapatilla adidas 2.jpeg" alt="zapatilla adidas">
-              <a class="ver" href="#">Ver Producto</a>
-            </div>
-            <div class="grid-item" data-aos="fade-right">
-              <img src="../imgs/zapatilla nike 1.jpeg" alt="zapatilla nike">
-              <a class="ver" href="#">Ver Producto</a>
-            </div>
-            <div class="grid-item" data-aos="fade-left">
-              <img src="../imgs/zapatilla nike 2.jpeg" alt="zapatilla nike">
-              <a class="ver" href="#">Ver Producto</a>
+
+          <div class="filtro-grupo">
+            <h4>Estilos</h4>
+            <div class="filtro-opciones">
+              <button data-estilo="all">Todos</button>
+              <button data-estilo="running">Running</button>
+              <button data-estilo="casual">Casual</button>
+              <button data-estilo="deportivo">Deportivo</button>
             </div>
           </div>
-        </section>
-        
-        <p class="texto">
-          Aprovecha los mejores productos de calidad premium de tus marcas favoritas, con descuentos imperdibles con tu suscripción, ¡se aceptan todos los medios de pago!
+        </div>
+        <div class="productos_contenido">
+          <p id="estado-filtros" class="estado-filtros">
+          Mostrando: Todos / Todos
         </p>
+
+        <div class="grid-container">
+          <div class="grid-item" data-marca="adidas" data-estilo="casual">
+            <img src="../imgs/zapatilla adidas 1.jpeg" alt="zapatilla adidas" />
+            <a class="ver" href="#">Ver Producto</a>
+          </div>
+          <div class="grid-item" data-marca="adidas" data-estilo="casual">
+            <img src="../imgs/zapatilla adidas 2.jpeg" alt="zapatilla adidas" />
+            <a class="ver" href="#">Ver Producto</a>
+          </div>
+          <div class="grid-item" data-marca="nike" data-estilo="deportivo">
+            <img src="../imgs/zapatilla nike 1.jpeg" alt="zapatilla nike" />
+            <a class="ver" href="#">Ver Producto</a>
+          </div>
+          <div class="grid-item" data-marca="nike" data-estilo="deportivo">
+            <img src="../imgs/zapatilla nike 2.jpeg" alt="zapatilla nike" />
+            <a class="ver" href="#">Ver Producto</a>
+          </div>
+          <div class="grid-item" data-marca="nike" data-estilo="running">
+            <img
+              src="../imgs/Nike - Zapatillas de Casual de hombre NIKE V5 RNR Nike.jpg"
+              alt="zapatilla nike"
+            />
+            <a class="ver" href="#">Ver Producto</a>
+          </div>
+          <div class="grid-item" data-marca="puma" data-estilo="casual">
+            <img
+              src="../imgs/Zapatilla Urbana Cuero Tifosi Grande Hombre___.jpg"
+              alt="zapatilla puma"
+            />
+            <a class="ver" href="#">Ver Producto</a>
+          </div>
+          <div class="grid-item" data-marca="atomik" data-estilo="casual">
+            <img
+              src="../imgs/Zapatilla Casual Unisex Reece Atomik Hombre Urbana Dygsport.jpg"
+              alt="zapatilla atomik"
+            />
+            <a class="ver" href="#">Ver Producto</a>
+          </div>
+          <div class="grid-item" data-marca="new-balance" data-estilo="running">
+            <img
+              src="../imgs/Zapatilla Urbana Mr 530  Unisex___.jpg"
+              alt="zapatilla new balance"
+            />
+            <a class="ver" href="#">Ver Producto</a>
+          </div>
+        </div>
+        </div>
         
-    
-</main>   
-    
-<footer class="footer">
+
+        
+      </section>
+
+      <p class="texto">
+        Aprovecha los mejores productos de calidad premium de tus marcas
+        favoritas, con descuentos imperdibles con tu suscripción, ¡se aceptan
+        todos los medios de pago!
+      </p>
+    </main>
+
+    <footer class="footer">
       <ul class="social-icon">
         <li class="icon-elem">
           <a class="icon" href="#">
-            <i class='bx bxl-instagram'></i>
+            <i class="bx bxl-instagram"></i>
           </a>
         </li>
         <li class="icon-elem">
           <a class="icon" href="#">
-            <i class='bx bxl-facebook-circle'></i>
+            <i class="bx bxl-facebook-circle"></i>
           </a>
         </li>
         <li class="icon-elem">
           <a class="icon" href="#">
-            <i class='bx bxl-whatsapp' ></i>
+            <i class="bx bxl-whatsapp"></i>
           </a>
         </li>
         <li class="icon-elem">
           <a class="icon" href="#">
-            <i class='bx bxl-twitter'></i>
+            <i class="bx bxl-twitter"></i>
           </a>
         </li>
       </ul>
       <ul class="menu">
         <li class="menu-elem">
-          <a class="menu-logo" href="../index.html"><img src="../imgs/Logo mio.png" alt="logo empresa" width="150px"></a>
+          <a class="menu-logo" href="../index.html"
+            ><img src="../imgs/Logo mio.png" alt="logo empresa" width="150px"
+          /></a>
         </li>
         <li class="menu-elem">
           <a class="menu-icon" href="productos.html">PRODUCTOS</a>
@@ -174,19 +190,30 @@
           <a class="menu-icon" href="suscribirse.html">SUSCRIBIRSE</a>
         </li>
       </ul>
-      
-      <div class="copy">
-        <small>&copy; 2024 <b>SNEAKERS STORE</b>- Todos Los Derechos Reservados.-</small>
-      </div>
-      
-</footer>
 
-   <!--scripts-->
-   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-   <script>
-     AOS.init();
-   </script>
-   <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
-   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
-</body>
+      <div class="copy">
+        <small
+          >&copy; 2024 <b>SNEAKERS STORE</b>- Todos Los Derechos
+          Reservados.-</small
+        >
+      </div>
+    </footer>
+
+    <!--scripts-->
+    <script src="../js/filtros.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+      integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+      crossorigin="anonymous"
+    ></script>
+  </body>
 </html>
