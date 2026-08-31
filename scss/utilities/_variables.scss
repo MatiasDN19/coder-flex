@@ -1,4 +1,20 @@
 // Variables
-$primary-color: #db4b43;
-$secondary-color: #000000;
-$background-color: #f8f9fa;
+// Paleta "Streetwear / Sneakerbox"
+$primary-color: #ff4b2e; // acento vermilion (CTAs, highlights, líneas de foco)
+$secondary-color: #0b0b0c; // base oscura casi negra
+$background-color: #f4f1ea; // hueso, texto/superficies claras
+
+$color-surface: #18181a; // superficie ligeramente por encima del fondo (cards, header)
+$color-surface-alt: #212124; // superficie de hover / bordes de tarjetas
+$color-text-muted: #9a9a9e; // texto secundario sobre fondo oscuro
+$color-line: rgba(244, 241, 234, 0.12); // líneas divisorias sutiles tipo etiqueta
+
+// Tipografía
+$font-display: "Anton", sans-serif; // titulares condensados, estilo cartel/caja
+$font-body: "Inter", sans-serif; // texto de lectura
+$font-mono: "Space Mono", monospace; // etiquetas tipo ticket/caja de sneaker
+
+// Radios de borde (suavizado sutil, no "pill")
+$radius-sm: 6px; // botones, inputs, chips, badges
+$radius-md: 12px; // cards, paneles, tiles
+$radius-lg: 20px; // hero, imágenes grandes

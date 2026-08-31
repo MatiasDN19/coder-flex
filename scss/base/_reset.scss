@@ -1,3 +1,5 @@
+@import "../utilities/variables";
+
 * {
     margin: 0;
     padding: 0;
@@ -7,9 +9,7 @@
 }
 
 body {
-    background-image: url(../imgs/Fondos-De-Pantalla.png);
-    background-repeat: no-repeat;
-    background-position: center center;
-    background-attachment: fixed;
-    background-size: cover;
+    background-color: $secondary-color;
+    color: $background-color;
+    font-family: $font-body;
 }

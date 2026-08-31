@@ -2,9 +2,10 @@
 .footer {
   position: relative;
   width: 100%;
-  background-image: linear-gradient(to bottom right, #000000, #4D4F52);
+  background-color: $color-surface;
+  border-top: 1px solid $color-line;
   min-height: 100px;
-  padding: 20px 50px;
+  padding: 40px 50px 30px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -19,14 +20,15 @@
     flex-wrap: wrap;
 
     .icon {
-      color: aliceblue;
+      color: $background-color;
       font-size: 25px;
       display: inline-block;
       margin: 0 10px;
-      transition: 0.5s;
-      
+      transition: 0.3s;
+
       &:hover {
-        transform: translateY(-10px);
+        color: $primary-color;
+        transform: translateY(-4px);
       }
     }
   }
@@ -36,27 +38,34 @@
     justify-content: center;
     position: relative;
     align-items: center;
-    margin: 10px 0;
+    margin: 15px 0;
     flex-wrap: wrap;
 
     .menu-icon {
-      color: white;
-      font-size: 20px;
+      color: $background-color;
+      font-family: $font-mono;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
       text-decoration: none;
       display: inline-block;
-      margin: 5px 10px;
-      opacity: 0.5;
+      margin: 5px 15px;
+      opacity: 0.6;
       transition: 0.3s;
 
       &:hover {
         opacity: 1;
+        color: $primary-color;
       }
       }
     }
     .copy{
-      color: aliceblue;
+      color: $color-text-muted;
+      font-family: $font-mono;
+      font-size: 0.7rem;
+      letter-spacing: 0.04em;
       text-align: center;
     }
   }
-  
+
 

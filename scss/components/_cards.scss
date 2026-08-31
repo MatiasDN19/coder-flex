@@ -3,62 +3,71 @@
 
 // Card Styles
 .card {
-  background-image: url(/imgs/tarjet.png);
-  background-size: cover;
-  background-position: center;
-  border-radius: 25px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: $color-surface;
+  border: 1px solid $color-line;
+  border-radius: $radius-md;
   width: 100%;
-  min-height: 500px;
+  min-height: 420px;
   max-width: 1000px;
   margin: 10px auto;
-  padding: 30px;
-  color: white;
+  padding: 3rem;
+  color: $background-color;
   display: flex;
   justify-content: flex-start;
   align-items: flex-end;
   position: relative;
 
-  .card-content{
-    max-width: 50%;
-    text-align: right;
-    padding-top: 0;
-    margin-top: 0;
+  &::before {
+    content: 'SNEAKER STORE';
+    position: absolute;
+    top: 2rem;
+    left: 3rem;
+    font-family: $font-mono;
+    font-size: 0.7rem;
+    letter-spacing: 0.16em;
+    color: $color-text-muted;
+  }
 
-    .destacado{
-      font-size: 45px;
-      font-family: "Kanit", sans-serif;
-      font-weight: 700;
-      margin-top: -10px;
-      margin-bottom: 30px;
-      color: #D8402B;
-      text-shadow: -2px 2px 3px rgba(0, 0, 0, 0.7);
+  .card-content {
+    max-width: 560px;
+    text-align: left;
+
+    .destacado {
+      font-family: $font-display;
+      font-weight: 400;
+      text-transform: uppercase;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      line-height: 1.05;
+      margin-bottom: 1.25rem;
+      color: $background-color;
     }
 
-    .text-card{
-      font-size: 20px;
-      font-family: "Montserrat", serif;
-      font-weight: bold;
-      line-height: 45px;
-      margin-top: -5px;
-      margin-bottom: 30px;
-      color: black;
-      justify-content: end;
+    .text-card {
+      font-family: $font-body;
+      font-size: 1.05rem;
+      font-weight: 400;
+      line-height: 1.6;
+      margin-bottom: 1.75rem;
+      color: $color-text-muted;
     }
   }
 
-  .btn{
-    background-color: black;
-    color: white;
-    padding: 10px 20px;
+  .btn {
+    background-color: $primary-color;
+    color: $secondary-color;
+    padding: 0.8rem 1.6rem;
     text-decoration: none;
-    border-radius: 25px;
-    font-weight: bold;
+    border-radius: $radius-sm;
+    font-family: $font-mono;
+    font-weight: 700;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
+    font-size: 0.85rem;
     display: inline-block;
+    transition: background-color 0.25s ease, color 0.25s ease;
 
     &:hover {
-      background-color: #333;
+      background-color: $background-color;
     }
   }
 }

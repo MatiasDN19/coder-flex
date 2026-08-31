@@ -18,6 +18,7 @@
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
     <!--link css-->
     <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/navbar.js" defer></script>
 
 </head>
 <body>
@@ -25,12 +26,17 @@
     <a class="logo" href="../index.html">
       <img src="../imgs/Logo mio.png" alt="Logo Empresa">
     </a>
-    <input type="checkbox" id="check">
-    <label for="check" class="icons">
+    <button
+      class="icons"
+      type="button"
+      aria-label="Abrir menu de navegacion"
+      aria-expanded="false"
+      aria-controls="navbar"
+    >
       <i class='bx bx-menu' id="menu-icon"></i>
       <i class='bx bx-x' id="close-icon"></i>
-    </label>
-  <nav class="navbar">
+    </button>
+  <nav class="navbar" id="navbar">
     <ul>
         <li><a class="link" href="../index.html">INICIO</a></li>
         <li><a class="link" href="productos.html">PRODUCTOS</a></li>
